@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/pizza.benjaminanderson.me.ico",
     "slug": "jwt-pizza",
     "status": "down",
-    "uptime": "99.39%",
-    "uptimeDay": "95.33%",
-    "uptimeWeek": "99.33%",
-    "uptimeMonth": "99.39%",
-    "uptimeYear": "99.39%",
+    "uptime": "88.25%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "85.50%",
+    "uptimeMonth": "88.25%",
+    "uptimeYear": "88.25%",
     "time": 199,
-    "timeDay": 318,
-    "timeWeek": 175,
+    "timeDay": 0,
+    "timeWeek": 180,
     "timeMonth": 199,
     "timeYear": 199,
     "dailyMinutesDown": {
-      "2026-12-17": 67
+      "2026-12-18": 176,
+      "2026-12-17": 1286
     }
   },
   {
@@ -25,18 +26,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/pizza-service.benjaminanderson.me.ico",
     "slug": "jwt-pizza-service",
     "status": "down",
-    "uptime": "99.39%",
-    "uptimeDay": "95.35%",
-    "uptimeWeek": "99.34%",
-    "uptimeMonth": "99.39%",
-    "uptimeYear": "99.39%",
+    "uptime": "88.26%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "85.51%",
+    "uptimeMonth": "88.26%",
+    "uptimeYear": "88.26%",
     "time": 234,
-    "timeDay": 321,
-    "timeWeek": 224,
+    "timeDay": 0,
+    "timeWeek": 219,
     "timeMonth": 234,
     "timeYear": 234,
     "dailyMinutesDown": {
-      "2026-12-17": 67
+      "2026-12-18": 176,
+      "2026-12-17": 1285
     }
   }
 ]
